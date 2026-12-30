@@ -95,6 +95,10 @@ python demand-engine/run.py         # real run, results in demand-engine/runs/<d
 3. Run `python scripts/build.py` again.
 4. Edit `test-data/` with leads that look like yours and run the demo until the bands match your answer key.
 
+## Marketing best practices
+
+Good practices for websites, SEO, AI search, social media, email and website safety are in [docs/best-practices.md](docs/best-practices.md), with sources and notes on how sure we are.
+
 ## Security
 
 - Your API key lives only in `.env` on your computer. `.env` is in `.gitignore`, and nothing in this repo contains a key.
